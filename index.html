@@ -100,7 +100,7 @@ nav{display:flex;flex-wrap:wrap;gap:2px}nav a{padding:11px 13px;border-radius:99
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px)}.two form{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}.w{grid-column:1/-1}@media(max-width:760px){.two{grid-template-columns:1fr}}
 </style>
 <section class="band"><div class="in"><h1>Find a place</h1><p>Some offer shadowing. Others offer volunteering or a program. Rules change, so check with them first.</p></div></section><section class="wrap" style="padding-top:20px">
-<div class="tools"><label for="q">Search<input id="q" type="search" placeholder="Name, place or type of work"></label><label for="known">What are you looking for?<select id="known"><option value="">Anything</option><option value="host">Job shadowing</option><option value="some">Volunteering, internships and programs</option><option value="ask">Places to ask (no program found)</option></select></label></div>
+<div class="tools"><label for="q">Search<input id="q" type="search" placeholder="Name, place or type of work"></label><label for="known">What are you looking for?<select id="known"><option value="">Anything</option><option value="host">Job shadowing</option><option value="some">Volunteering, internships and programs</option><option value="ask">Might say yes if you ask</option></select></label></div>
 <div class="chips" id="chips" role="group" aria-label="Career field"></div>
 <p id="n" role="status"></p><ul class="cards" id="list"></ul><div class="mid"><button class="line" id="more" type="button">Show more places</button></div></section>
 <section class="how"><div class="wrap two">
@@ -164,7 +164,7 @@ Arts:['#ffb3db','the arts','<path d="M12 3a9 9 0 0 0 0 18c2 0 2-1.500 1.500-2.50
 Engineering:['#ffbe73','engineering','<path d="M2 16h20M2 19h20M6 19V6M18 19V6M2 13q3-2 4-7 6 13 12 0 1 5 4 7M10 12v4M14 12v4"/>'],
 Architecture:['#bccbff','architecture','<path d="M3 21h18M5 21V10l7-6 7 6v11M10 21v-6h4v6M8.500 11h1M14.500 11h1"/>']};
 const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${C[k][2]}</svg>`;
-const H={host:'Job shadowing',some:'Student program',ask:'Ask if they take students',own:'Added by you'},T=['Not contacted','Plan to ask','Emailed','Said yes','Said no'];
+const H={host:'Job shadowing',some:'Student program',ask:'No student program found, but you can ask',own:'Added by you'},T=['Not contacted','Plan to ask','Emailed','Said yes','Said no'];
 let my={};try{my=JSON.parse(localStorage.getItem('shadow-track'))||{}}catch{}
 try{for(const o of JSON.parse(localStorage.getItem('shadow-own'))||[])F.unshift([String(o[0]),C[o[1]]?o[1]:'Health','','own','',''])}catch{}
 const save=()=>{try{localStorage.setItem('shadow-track',JSON.stringify(my));localStorage.setItem('shadow-own',JSON.stringify(F.filter(f=>f[3]=='own').reverse().map(f=>[f[0],f[1]])))}catch{}};
