@@ -6,8 +6,8 @@ const PLACES=[
 ['Houston Methodist Research Internship','Health','6565 Fannin St, Houston','some','Summer lab work, June 1 to August 6, 2027. Apply by January 29, 2027','https://www.houstonmethodist.org/academic-institute/education/research/summer-internship-program/highschoolresearchinternship/'],
 ['OakBend Medical Center','Health','1705 Jackson St, Richmond. 281-633-4015','some','Summer internship for students entering grade 11 or 12','https://oakbendmedcenter.org/summer-internship-program'],
 ['Baylor College of Medicine OB/GYN','Health','Houston','some','Summer clinical research program. 2026 applications were open in March','https://pantheon.bcm.edu/departments/obstetrics-and-gynecology/research/high-school-student-summer-internship-program-in-clinical-research'],
-['MD Anderson Cancer Center','Health','Houston','some','Full-time summer lab program for Texas seniors','https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/high-school-summer-program.html'],
-['The Health Museum','Health','Houston','some','Youth volunteering in the summer','https://teenlife.com/l/volunteer/the-health-museum-youth-volunteer'],
+['MD Anderson Cancer Center','Health','Houston','some','Paid full-time summer lab program for Texas seniors, June 7 to August 13, 2027. Apply by January 13, 2027, with two recommendation letters. You must be 18 by June 7','https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/how-to-apply.html'],
+['The Health Museum','Health','1515 Hermann Dr, Houston. 713-521-1515','some','Volunteer shifts, posted at the start of each month. Under 18 needs a parent’s consent or a school group','https://thehealthmuseum.org/join-give/volunteer/'],
 ['St. Luke’s Health, The Woodlands','Health','The Woodlands','some','Junior volunteer program. Posted rules are from 2025','https://www.stlukeshealth.org/locations/woodlands-hospital/volunteering/jr-volunteer-program'],
 ['Texas Children’s Hospital','Health','Texas Medical Center','some','Summer volunteering for ages 15 to 17','https://texaschildrenspeople.org/summer-junior-volunteers'],
 ['Texas Children’s West Campus','Health','18200 Katy Fwy, Houston. 832-227-1185','some','Junior volunteering, age 15 and up','https://www.texaschildrens.org/patients-families/volunteer-services/west-campus'],
@@ -18,6 +18,7 @@ const PLACES=[
 ['Harris County Attorney’s Office','Law','Downtown Houston','some','Two-week paid Summer Legal Academy for Harris County students','https://cao.harriscountytx.gov/Students'],
 ['Houston Bar Association internship','Law','Houston','some','Eight-week summer placements through Communities In Schools campuses','https://stylemagazine.com/news/2026/may/06/texas-bar-foundation-grant-expands-legal-internship-opportunity-for-houston-students/'],
 ['UH Law Center','Law','University of Houston','some','Held a legal careers event for high schoolers in 2026','https://law.uh.edu/news/spring2026/0305hs.asp'],
+['Houston Teen Court','Law','1400 Lubbock St, Houston. 713-247-5479','some','Teens argue and decide real juvenile citation cases. Meets the last Wednesday of each month, 5:30 to 8 pm. Email teen.court@houstontx.gov for a packet','https://www.houstontx.gov/courts/teen_court.html'],
 ['Genesys Works Houston','Business and tech','Houston','some','Training, then a paid internship senior year','https://genesysworks.org/houston/'],
 ['Hire Houston Youth','Business and tech','Houston','some','Paid summer jobs and internships with many kinds of employers','https://houstontx.gov/education/career-development'],
 ['Houston TechConnect','Business and tech','Houston community centers','some','Interns lead hands-on tech activities for kids in summer','https://www.houstontx.gov/education/career-development.html'],
@@ -28,6 +29,7 @@ const PLACES=[
 ['UTHealth McGovern Medical School','Science and space','Texas Medical Center','some','Summer research with medical school scientists','https://med.uth.edu/bmb/high-school-summer-research-program/'],
 ['UH Molecular Medicine Summer Program','Science and space','University of Houston','some','Two full-time weeks exploring medicine and research. Ask about cost','https://www.uh.edu/nsm/biology-biochemistry/news-events/mmsip/index.php'],
 ['Houston Museum of Natural Science','Science and space','Museum District, Houston','some','Has run a summer Ecoteen volunteer program','https://preview.houstonchronicle.com/families/just-for-teens-involvement-expands-at-houston-16424013'],
+['Houston Museum of Natural Science at Sugar Land','Science and space','13016 University Blvd, Sugar Land. 281-313-2277','some','SciTeen summer volunteering, at least four weeks. Summer 2026 is closed. Fill out the interest form to hear about 2027','https://sugarland.hmns.org/volunteer/'],
 ['Houston Zoo','Animals','Houston','some','Zoo Crew teen program. Some returning teens shadow keepers','https://www.houstonzoo.org/make-memories/teens/'],
 ['Wildlife Center of Texas','Animals','Houston','some','Feed and care for rescued wildlife. No orientations October to January','https://houstonspca.org/wildlife-center/volunteer-wildlife-rescue'],
 ['Houston Humane Society','Animals','14700 Almeda Rd, Houston','some','Youth volunteering. A parent has to apply too','https://www.houstonhumane.org/volunteer'],
@@ -35,7 +37,7 @@ const PLACES=[
 ['Fort Bend County Animal Services','Animals','Fort Bend County','ask','Takes volunteers. Ask about age rules','https://fortbendcountytx.gov/government/departments/health-and-human-services/animal-services/volunteer'],
 ['Houston SPCA','Animals','Houston','ask','Its vet summer jobs are for college students. Ask about teens','https://houstonspca.org/veterinary-partners/'],
 ['Sugar Land Animal Shelter','Animals','Sugar Land','ask','Takes volunteers after extra training. Ask about age rules','https://www.sugarlandtx.gov/DocumentCenter/View/41209/MYAC-Parent_Student-Agreement-2026'],
-['Contemporary Arts Museum Houston','Arts','5216 Montrose Blvd, Houston','some','Paid Teen Council for grades 10 to 12','https://camh.org/programs/teens/apply-to-teen-council/'],
+['Contemporary Arts Museum Houston','Arts','5216 Montrose Blvd, Houston','some','Paid Teen Council, August to May. Applications open each spring, so check back in early 2027','https://camh.org/programs/teens/apply-to-teen-council/'],
 ['Alley Theatre','Arts','615 Texas Ave, Houston','some','Five-week summer theater conservatory, plus a spring break acting camp','https://www.alleytheatre.org/education/for-youth'],
 ['Glassell School of Art','Arts','Museum of Fine Arts, Houston','some','Early College art classes for high schoolers','https://www.mfah.org/ecp'],
 ['City of Houston Summer Jobs','Public service','Houston','some','Paid work in city departments. 2026 applications opened in February','https://houstontx.gov/hr/gyow/summer-jobs'],
@@ -63,12 +65,13 @@ const PLACES=[
 // Ages or grades, shown as a tag on the card. Use the exact place name.
 const WHO={
 'Houston Methodist Research Internship':'Grades 11 and 12','OakBend Medical Center':'Age 16 and up','Baylor College of Medicine OB/GYN':'Age 16 and up',
-'MD Anderson Cancer Center':'Seniors, age 18 and up','The Health Museum':'Ages 16 to 18','St. Luke’s Health, The Woodlands':'Age 16 and up',
+'MD Anderson Cancer Center':'Seniors, age 18 and up','The Health Museum':'Age 15 and up','St. Luke’s Health, The Woodlands':'Age 16 and up',
 'UTHealth McGovern Medical School':'Rising juniors and seniors','UH Molecular Medicine Summer Program':'Ages 15 to 18','Hire Houston Youth':'Ages 16 to 24',
 'Houston TechConnect':'Ages 16 to 24','Bank of America Youth Internship':'Ages 16 to 24','Wildlife Center of Texas':'Age 16 and up','Alley Theatre':'Rising grade 9 and up',
 'City of Houston Summer Jobs':'Ages 16 to 24','Children’s Museum Houston':'Ages 14 to 17','Houston Parks Teen Mentors':'Ages 14 to 17',
 'Texas Children’s Hospital':'Ages 15 to 17','Texas Children’s West Campus':'Age 15 and up','Houston Methodist Clear Lake':'Age 16 and up',
 'Memorial Hermann Texas Medical Center':'Age 15 and up','Genesys Works Houston':'Seniors, apply as a junior','NASA Texas Aerospace Scholars':'Grades 11 and 12',
 'Houston Zoo':'Age 13 and up','Contemporary Arts Museum Houston':'Grades 10 to 12','Sugar Land Teen Police Academy':'Ages 14 to 18',
-'Fort Bend Sheriff Youth Explorers':'Ages 14 to 18','Fort Bend County Libraries':'Grades 9 to 12'
+'Fort Bend Sheriff Youth Explorers':'Ages 14 to 18','Fort Bend County Libraries':'Grades 9 to 12',
+'Houston Teen Court':'High school students','Houston Museum of Natural Science at Sugar Land':'Entering grades 9 to 12'
 };
